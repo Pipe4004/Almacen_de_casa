@@ -1,0 +1,4 @@
+model: Aquí irán las clases que representan los datos (las tablas de la base de datos).
+repository: Aquí irán las interfaces que se comunican directamente con la base de datos.
+service: Aquí irá la lógica principal del negocio. Toma decisiones y procesa datos.
+controller: Aquí irán las clases que reciben las peticiones de internet (desde Postman o un navegador) y entregan las respuestas.
